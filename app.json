@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "StepX",
+    "slug": "stepx",
+    "scheme": "stepx",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.stepx.mobile",
+      "infoPlist": {
+        "NSMotionUsageDescription": "StepX đếm bước chân để theo dõi quãng đi và mở một ngày trong kiếp sống."
+      }
+    },
+    "android": {
+      "package": "app.stepx.mobile",
+      "permissions": ["android.permission.ACTIVITY_RECOGNITION"],
+      "adaptiveIcon": {
+        "backgroundColor": "#14110E",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["expo-router", "expo-status-bar"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
